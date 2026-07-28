@@ -776,10 +776,11 @@
         },
         {
           "key": "social.instagram",
-          "label": "Instagram URL (mis. https://instagram.com/username)",
+          "label": "Instagram URL (mis. https://instagram.com/username) — sync di 2 tempat",
           "type": "text",
           "selector": "[data-social-instagram]",
-          "attribute": "href"
+          "attribute": "href",
+          "multi": true
         },
         {
           "key": "social.linkedin",
