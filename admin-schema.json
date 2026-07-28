@@ -113,13 +113,13 @@
           "key": "hero.stat4-num",
           "label": "Statistik 4 — angka",
           "type": "text",
-          "selector": "main > section:first-of-type .text-center:nth-child(4) > div:first-child"
+          "selector": "main > section:first-of-type .flex.items-center.justify-center.gap-8 > .text-center:nth-child(4) > div:first-child"
         },
         {
           "key": "hero.stat4-label",
           "label": "Statistik 4 — label",
           "type": "text",
-          "selector": "main > section:first-of-type .text-center:nth-child(4) > div:last-child"
+          "selector": "main > section:first-of-type .flex.items-center.justify-center.gap-8 > .text-center:nth-child(4) > div:last-child"
         }
       ]
     },
@@ -700,7 +700,7 @@
           "key": "cta.subtitle",
           "label": "Sub-judul",
           "type": "textarea",
-          "selector": "#cta p"
+          "selector": "#cta p:first-of-type"
         },
         {
           "key": "cta.btn1",
@@ -807,7 +807,7 @@
           "key": "footer.tagline",
           "label": "Tagline brand",
           "type": "textarea",
-          "selector": "footer .lg\\:col-span-2 > p"
+          "selector": "footer .lg\\:col-span-2 > p:first-of-type"
         },
         {
           "key": "footer.copyright",
