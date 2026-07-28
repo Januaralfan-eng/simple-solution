@@ -756,16 +756,18 @@
         },
         {
           "key": "contact.email-href",
-          "label": "Email link (mis. mailto:hello@yourdomain.com)",
+          "label": "Email link (mis. mailto:hello@yourdomain.com) — sync di 2 tempat",
           "type": "text",
           "selector": "[data-contact-email]",
-          "attribute": "href"
+          "attribute": "href",
+          "multi": true
         },
         {
           "key": "contact.email-text",
-          "label": "Email tampilan (yang terlihat di footer)",
+          "label": "Email tampilan (yang terlihat di kartu kontak & footer) — sync di 2 tempat",
           "type": "text",
-          "selector": "[data-contact-email]"
+          "selector": "[data-contact-email]",
+          "multi": true
         },
         {
           "key": "social.github",
@@ -781,6 +783,12 @@
           "selector": "[data-social-instagram]",
           "attribute": "href",
           "multi": true
+        },
+        {
+          "key": "social.instagram-handle",
+          "label": "Instagram username tampilan (mis. @namamu) — hanya di kartu kontak, ikon footer tidak ikut berubah",
+          "type": "text",
+          "selector": "#contact-form [data-social-instagram]"
         },
         {
           "key": "social.linkedin",
